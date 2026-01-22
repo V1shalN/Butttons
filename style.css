@@ -1,0 +1,289 @@
+
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body
+{
+    justify-items: center;
+    background: #27282c;
+}
+.vdev
+{
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    text-transform: uppercase;
+    font-size: 2em;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+    padding: 10px 30px;
+}
+
+.header {
+    display: flex;
+    min-height: 15vh; 
+    flex-direction: row;
+    margin-top: 40px;
+    gap: 50px;
+}
+.section {
+    margin-top: clamp(40px, 8vh, 120px);
+}
+
+.vn a {
+    position: relative;
+    background: #fff;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    letter-spacing: 0.1em;
+    font-weight: 400;
+    padding: 10px 30px;
+    transition: 0.5s;
+    cursor: pointer;
+   
+}
+
+.vn a:hover {
+    background: var(--clr);
+    color: var(--clr);
+    letter-spacing: 0.25em;
+    box-shadow: 0 0 35px var(--clr);
+}
+
+.vn a::before {
+    content: '';
+    position: absolute;
+    inset: 2px;
+    background: #27282c; 
+}
+
+.vn a span {
+    position: relative;
+    z-index: 1;
+}
+.vn a i {
+    position: absolute;
+    inset: 0;
+    display: block;
+}
+.vn a i::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 80%;
+    width: 10px;
+    height: 4px;
+    background: #27282c;
+    transform: translateX(-50%) skewX(325deg);
+    transition: 0.5s;
+}
+.vn a:hover i::before{
+    width: 20px;
+    left: 20px;
+}
+
+.vn a i::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    width: 10px;
+    height: 4px;
+    background: #27282c;
+    transform: translateX(-50%) skewX(325deg);
+    transition: 0.5s;
+}
+.vn a:hover i::after{
+    width: 20px;
+    left: 175px;
+}
+
+.next {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.btn {
+    position: relative;
+    padding: 15px 45px;
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+    color: #fff;
+    background: transparent;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    background: #1f2024;
+    border-radius: 12px;
+    z-index: -1;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(
+        45deg,
+        #ff0000,
+        #ff7300,
+        #fffb00,
+        #48ff00,
+        #00ffd5,
+        #002bff,
+        #ff00c8,
+        #ff0000
+    );
+    background-size: 400%;
+    z-index: -2;
+    filter: blur(8px);
+    animation: glow 8s linear infinite;
+}
+
+.btn:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+@keyframes glow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.next1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    padding: 30px;
+}
+
+.btn1 {
+    position: relative;
+    padding: 16px 40px;
+    margin: 13px;
+    font-size: 1rem;
+    letter-spacing: 0.18em;
+    color: #fff;
+    background: transparent;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.btn1::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    background: var(--bg);
+    border-radius: 12px;
+    z-index: -1;
+}
+
+.btn1::before {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    background: linear-gradient(
+        120deg,
+        var(--glow),
+        transparent,
+        var(--glow)
+    );
+    filter: blur(10px);
+    opacity: 0.75;
+    z-index: -2;
+    transition: opacity 0.35s ease;
+}
+
+.btn1:hover {
+    transform: translateY(-7px) scale(1.05);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.55);
+}
+
+.btn1:hover::before {
+    opacity: 1;
+}
+
+.btn1:active {
+    transform: scale(0.96);
+}
+
+
+
+.nsd {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.glass-btn {
+    position: relative;
+    padding: 16px 50px;
+    font-size: 1rem;
+    letter-spacing: 0.15em;
+    color: #fff;
+    text-transform: uppercase;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.15),
+        rgba(255,255,255,0.05)
+    );
+    backdrop-filter: blur(12px);
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.glass-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 120%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.6),
+        transparent
+    );
+    transition: 0.6s;
+}
+
+
+.glass-btn:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.glass-btn:hover::before {
+    left: 120%;
+}
+
+.glass-btn:active {
+    transform: scale(0.96);
+}
